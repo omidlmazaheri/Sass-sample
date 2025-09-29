@@ -1,0 +1,58 @@
+ @import "initialize";
+ @import "bs5";
+ @import "reset";
+@import "Vazirmatn-FD-font-face";
+ @import "colors";
+ @import "mixins";
+
+
+
+
+ * {
+     font-family: $font-family;
+     margin: $init-margin;
+ }
+
+ h1 {
+     font-size: $h1-fontsize;
+     color: $mutted;
+ }
+
+ h2 {
+     font-size: $h2-fontsize;
+     font-weight: $h2-fontweight;
+     color: $mutted;
+ }
+
+ .rounded-box {
+     width: $box-width;
+     height: $box-height;
+     background: $bg-light ;
+     border-radius: 50px;
+     text-align: center;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     font-weight: bolder;
+ }
+ nav {
+    background-color: $bg-black;
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  li {
+    display: inline-block;
+  }
+  a {
+    display: block;
+    padding: 6px 12px;
+    text-decoration: none;
+    color: $text-white;
+  }
+}
+.danger {
+  @include important-text;
+  background-color: $bg-light;
+}
